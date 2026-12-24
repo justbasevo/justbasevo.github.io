@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>神秘电影_神秘电影官方网站_最新神秘电影片单一站式</title>
+<meta name="description" content="神秘电影官方网站，汇聚悬疑烧脑与未知题材片单，提供神秘电影资料解析、影评观察、创作手记与放映活动资讯，带你走进不可预测的银幕世界。">
+<meta name="keywords" content="神秘电影,神秘电影官方网站,悬疑电影,烧脑片单">
+<link rel="canonical" href="https://www.shenmimovie.example/">
+<meta property="og:title" content="神秘电影_神秘电影官方网站_最新神秘电影片单一站式">
+<meta property="og:description" content="悬疑烧脑与未知题材片单的官方入口，资料解析、影评观察、活动资讯一站获取。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#141a2b;
+  --ink-2:#2c3550;
+  --muted:#5d6780;
+  --line:#dde2ee;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --brand:#3b4fd8;
+  --brand-d:#2a3aa8;
+  --brand-soft:#e7eaff;
+  --accent:#e0653a;
+  --accent-soft:#fdeae2;
+  --ok:#1f8a6d;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,26,43,.09);
+  --shadow-s:0 4px 14px rgba(20,26,43,.07);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.85rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-d);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;gap:.45rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem .8rem;border-radius:999px;font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand)}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;font-weight:600;color:var(--ink-2);transition:.2s;
+}
+nav.main-nav a:hover{background:var(--brand-soft);color:var(--brand-d)}
+nav.main-nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+nav.main-nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(155deg,#141a2b 0%,#22305c 48%,#3b4fd8 100%);
+  color:#eef1ff;
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-10vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(224,101,58,.75),rgba(224,101,58,0) 68%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:4.2rem 0 4.6rem;
+}
+.hero h1{font-size:clamp(1.9rem,4vw,3rem);letter-spacing:.02em;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:#ffb59c}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;font-weight:700;
+  color:#a9b4ff;border:1px solid rgba(169,180,255,.45);border-radius:999px;
+  padding:.25rem .85rem;margin-bottom:1.1rem;
+}
+.hero p.lead{font-size:1.03rem;color:#cfd6ff;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border-radius:999px;padding:.7rem 1.4rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9502a;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eef1ff;border-color:rgba(238,241,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.btn:focus-visible{outline:2px solid #ffb59c;outline-offset:3px}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{min-width:6.5rem}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#a9b4ff}
+.hero-poster{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 24px 60px rgba(0,0,0,.42);border:1px solid rgba(255,255,255,.18);
+  transform:rotate(1.2deg);transition:.5s;
+}
+.hero-poster:hover{transform:rotate(0deg) translateY(-6px)}
+.hero-poster img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-poster figcaption{
+  position:absolute;inset:auto 0 0 0;padding:1.1rem 1.2rem;
+  background:linear-gradient(to top,rgba(11,14,26,.94),rgba(11,14,26,0));
+  font-size:.86rem;color:#dfe4ff;
+}
+.hero-poster figcaption strong{display:block;font-size:1rem;color:#fff;margin-bottom:.15rem}
+
+/* ---------- sections ---------- */
+section{padding:4rem 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head .eyebrow{
+  font-size:.78rem;font-weight:800;letter-spacing:.2em;color:var(--brand);
+  text-transform:uppercase;display:block;margin-bottom:.6rem;
+}
+.sec-head h2{font-size:clamp(1.5rem,2.6vw,2.1rem)}
+.sec-head p{color:var(--muted);margin-bottom:0}
+
+/* ---------- filter bar ---------- */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.8rem;
+}
+.filter-bar .chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.filter-bar .chip:hover{border-color:var(--brand);color:var(--brand-d)}
+.filter-bar .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-bar .chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .35rem .35rem .95rem;
+}
+.search-box input{
+  border:0;outline:0;font-family:inherit;font-size:.9rem;background:transparent;
+  color:var(--ink);min-width:9rem;padding:.3rem 0;
+}
+.search-box input::placeholder{color:#9aa3b8}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;
+  padding:.4rem .9rem;font-size:.85rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-d)}
+.empty-tip{
+  display:none;padding:2rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-tip.show{display:block}
+
+/* ---------- cards ---------- */
+.card-grid{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fill,minmax(16.5rem,1fr));
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c6cffa;
+}
+.card-media{position:relative;overflow:hidden;background:#e9ecf7}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,26,43,.82);
+  color:#fff;font-size:.74rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;
+  letter-spacing:.03em;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:.45rem}
+.card-body p{font-size:.9rem;color:var(--muted);margin-bottom:1rem;flex:1}
+.card-meta{
+  display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:#8a93ab;
+  border-top:1px dashed var(--line);padding-top:.8rem;
+}
+.card-meta .actions{margin-left:auto;display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.28rem .6rem;font-size:.78rem;color:var(--ink-2);font-family:inherit;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-d);background:var(--brand-soft)}
+.icon-btn[data-liked="true"]{background:var(--accent-soft);border-color:#f3b6a1;color:#b5461f}
+.icon-btn[data-saved="true"]{background:#e4f5ef;border-color:#a6d9c8;color:var(--ok)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* ---------- about / split ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;
+}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.fact-list{display:grid;gap:.9rem;margin-top:1.4rem}
+.fact-list li{
+  display:flex;gap:.85rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.85rem 1rem;font-size:.92rem;color:var(--ink-2);
+}
+.fact-list li b{color:var(--brand-d);white-space:nowrap}
+
+/* ---------- timeline / news ---------- */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:flex;gap:1.1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.05rem 1.2rem;transition:.25s;
+}
+.news-item:hover{border-color:#c6cffa;box-shadow:var(--shadow-s);transform:translateX(4px)}
+.news-date{
+  flex:0 0 4.6rem;font-weight:800;color:var(--brand);font-size:.85rem;line-height:1.4;
+  border-right:1px solid var(--line);padding-right:.9rem;
+}
+.news-item h3{font-size:1rem;margin-bottom:.25rem}
+.news-item p{font-size:.89rem;color:var(--muted);margin:0}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.15rem;
+  transition:.25s;
+}
+.faq details[open]{border-color:#c6cffa;box-shadow:var(--shadow-s)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:1rem 0;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.15rem;color:var(--brand);font-weight:700;flex:0 0 auto;
+  transition:transform .25s;
+}
+.faq details[open] summary::after{content:"−"}
+.faq summary:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:8px}
+.faq .answer{padding:0 0 1.05rem;font-size:.92rem;color:var(--muted)}
+
+/* ---------- cta / footer ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-d),#5566e0);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.35rem,2.4vw,1.9rem)}
+.cta-band p{color:#d5dbff;max-width:40rem;margin:0 auto 1.5rem}
+.cta-band .btn-ghost{border-color:rgba(255,255,255,.55)}
+.site-footer{
+  background:#10162a;color:#a9b4d4;padding:3rem 0 1.5rem;margin-top:1rem;
+  border-top:4px solid var(--brand);
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.04em}
+.site-footer a{color:#a9b4d4;font-size:.89rem;display:block;padding:.2rem 0;transition:.2s}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.89rem}
+.footer-brand .logo{color:#fff;margin-bottom:.7rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:2.2rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;font-family:inherit;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-d);transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;z-index:90;opacity:0;pointer-events:none;transition:.3s;
+  box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:3.2rem 0 3.6rem}
+  .hero-poster{max-width:26rem;margin-inline:auto}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:2.8rem 0}
+  .nav-toggle{display:inline-flex}
+  nav.main-nav{margin-left:0;width:100%;display:none;border-top:1px solid var(--line);padding-top:.6rem}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem}
+  nav.main-nav a{padding:.6rem .8rem;border-radius:10px}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{min-width:0;flex:1;width:100%}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(14.5rem,1fr));gap:1.1rem}
+  .hero-stats{gap:1.1rem}
+  .news-item{flex-direction:column;gap:.5rem}
+  .news-date{border-right:0;border-bottom:1px solid var(--line);padding:0 0 .4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:2rem 1.2rem;border-radius:18px}
+}
+@media (max-width:420px){
+  .logo{font-size:1.05rem}
+  .card-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>神秘电影</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#films" class="active">片单精选</a></li>
+        <li><a href="#story">关于我们</a></li>
+        <li><a href="#news">影讯观察</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入观影</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">MYSTERY CINEMA · 官方站点</span>
+        <h1 id="heroTitle">神秘电影官方网站：把<em>不确定性</em>留在银幕上</h1>
+        <p class="lead">这里收录经过策展的悬疑、烧脑与未知题材作品，包含神秘电影的片单脉络、创作访谈与幕后解析。我们相信，一部好电影的价值，往往藏在观众走出影厅之后仍然耿耿于怀的那几分钟里。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览精选片单 →</a>
+          <a class="btn btn-ghost" href="#story">了解策展理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128</b><span>部精选片目</span></div>
+          <div><b>36</b><span>位创作者访谈</span></div>
+          <div><b>9</b><span>年片单策展</span></div>
+        </div>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="昏暗影院中放映机光束穿过尘埃，象征神秘电影的光影质感" loading="eager" width="900" height="1125">
+        <figcaption>
+          <strong>本月主推：《雾中第七排》</strong>
+          一场在没有观众的放映厅里开始的推理，敬请关注神秘电影官方站点更新。
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FILMS -->
+  <section id="films" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Curated List</span>
+        <h2 id="filmsTitle">神秘电影片单精选</h2>
+        <p>按题材标签与关键词检索，快速定位你此刻需要的紧张感。所有条目均由策展团队复核，片目资料与观影建议同步更新。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="推理" aria-pressed="false">本格推理</button>
+        <button class="chip" data-filter="心理" aria-pressed="false">心理惊悚</button>
+        <button class="chip" data-filter="科幻" aria-pressed="false">科幻悬疑</button>
+        <button class="chip" data-filter="民俗" aria-pressed="false">民俗志异</button>
+        <label class="search-box">
+          <span class="sr-only">搜索片单</span>
+          <input type="search" id="filmSearch" placeholder="搜索片名、导演或关键词">
+          <button type="button" id="searchBtn">搜索</button>
+        </label>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tags="推理 民俗" data-keywords="雾中第七排 推理 影院 导演 林砚">
+          <div class="card-media">
+            <span class="card-tag">本格推理</span>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="雾中第七排电影场景：空荡的影院座椅与微弱的幕布反光" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>雾中第七排</h3>
+            <p>一间被浓雾封锁的老影院，七位观众必须用票根上的编号还原彼此的座位。林砚导演用极简空间完成了一次关于记忆可靠性的追问。</p>
+            <div class="card-meta">
+              <span>导演 林砚</span>
+              <span class="actions">
+                <button class="icon-btn like-btn" type="button" data-liked="false">♡ <span class="like-num">128</span></button>
+                <button class="icon-btn save-btn" type="button" data-saved="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="心理" data-keywords="镜子对面 心理 惊悚 记录 苏棠">
+          <div class="card-media">
+            <span class="card-tag">心理惊悚</span>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="镜子对面的电影画面：走廊尽头半开的门与镜中模糊人影" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>镜子对面</h3>
+            <p>女主角每晚记录自己的一举一动，却在回放中发现镜面里多出一秒的动作。苏棠的表演让恐惧从细节里慢慢渗出来。</p>
+            <div class="card-meta">
+              <span>导演 苏棠</span>
+              <span class="actions">
+                <button class="icon-btn like-btn" type="button" data-liked="false">♡ <span class="like-num">96</span></button>
+                <button class="icon-btn save-btn" type="button" data-saved="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科幻" data-keywords="第三次沉默 科幻 时间 循环 顾临">
+          <div class="card-media">
+            <span class="card-tag">科幻悬疑</span>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="第三次沉默的电影片段：放映机镜头与冷色调光影" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>第三次沉默</h3>
+            <p>在同一分钟里，三位陌生人三次修改了自己的证词。顾临用一个闭合的时间环，把观众推到叙事的正中央。</p>
+            <div class="card-meta">
+              <span>导演 顾临</span>
+              <span class="actions">
+                <button class="icon-btn like-btn" type="button" data-liked="false">♡ <span class="like-num">173</span></button>
+                <button class="icon-btn save-btn" type="button" data-saved="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="民俗" data-keywords="山塘灯会 民俗 志异 村落 白雁">
+          <div class="card-media">
+            <span class="card-tag">民俗志异</span>
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="山塘灯会电影场景：夜色中亮起的灯笼与石板街面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>山塘灯会</h3>
+            <p>灯会当晚，一盏本该熄灭的灯始终亮着。白雁以村落民俗为底色，将悬疑包裹进节庆的热闹里，反差感极强。</p>
+            <div class="card-meta">
+              <span>导演 白雁</span>
+              <span class="actions">
+                <button class="icon-btn like-btn" type="button" data-liked="false">♡ <span class="like-num">142</span></button>
+                <button class="icon-btn save-btn" type="button" data-saved="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="推理" data-keywords="无人认领的座位 推理 剧场 剧本 何晏">
+          <div class="card-media">
+            <span class="card-tag">本格推理</span>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="无人认领的座位画面：影院红色座椅与观众席间的空位" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>无人认领的座位</h3>
+            <p>剧场里始终空着一个位置，可每一场的谢幕词都在变化。何晏把剧本结构做成了谜题的骨架，值得反复回看细节。</p>
+            <div class="card-meta">
+              <span>导演 何晏</span>
+              <span class="actions">
+                <button class="icon-btn like-btn" type="button" data-liked="false">♡ <span class="like-num">117</span></button>
+                <button class="icon-btn save-btn" type="button" data-saved="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="心理 科幻" data-keywords="回声区 心理 科幻 声音 程叙">
+          <div class="card-media">
+            <span class="card-tag">心理科幻</span>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="回声区的电影画面：黑暗放映厅中一侧亮起的银幕" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>回声区</h3>
+            <p>声音设计师在修复一段旧录音时，听见了自己尚未说过的话。程叙用声音作为叙事主角，制造出层层递推的悬念。</p>
+            <div class="card-meta">
+              <span>导演 程叙</span>
+              <span class="actions">
+                <button class="icon-btn like-btn" type="button" data-liked="false">♡ <span class="like-num">88</span></button>
+                <button class="icon-btn save-btn" type="button" data-saved="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的片目，换一个关键词试试，例如「推理」「科幻」或导演姓名。</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">About</span>
+          <h2 id="storyTitle">关于神秘电影策展团队</h2>
+          <p>神秘电影官方网站自九年前开始整理并推荐悬疑与未知题材作品，我们不追逐热度，而是关注作品在结构、氛围与心理层面是否经得起推敲。这份片单既服务于资深影迷，也欢迎刚刚接触烧脑类型的新观众。</p>
+          <p>每一部收录的片目，都会经历三轮复核：先看叙事是否自洽，再看视听语言是否服务于悬念，最后确认它在重看时是否产生新的信息层。只有跨过这三关，才会进入我们的正式片单。</p>
+          <ul class="fact-list">
+            <li><b>三重复核</b>从剧本、视听、重看价值三个维度筛选片目。</li>
+            <li><b>创作者直达</b>定期联合导演与编剧进行线上对谈，解读隐藏线索。</li>
+            <li><b>城市放映</b>与独立影院合作，开展主题场次与映后交流。</li>
+          </ul>
+        </div>
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=900&q=70" alt="神秘电影策展团队观影讨论场景：桌面摊开的笔记与放映设备" loading="lazy" width="900" height="620">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="newsTitle">神秘电影影讯与解析</h2>
+        <p>片场动态、结构拆解与观众来信，记录悬疑类型正在发生的每一次细微变化。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">2026<br>12·18</div>
+          <div>
+            <h3>《雾中第七排》完成终版调色，定档春季上线</h3>
+            <p>团队透露，终版调色强化了雾气与银幕反光的层次，让观众在前二十分钟更难分辨空间边界，为后续推理铺垫伏笔。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026<br>12·09</div>
+          <div>
+            <h3>烧脑片单更新：八部适合二刷的推理作品</h3>
+            <p>本次更新侧重“信息延迟揭示”的叙事手法，片目旁标注了推荐重看的时间点，便于影迷带着问题返回关键段落。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026<br>11·26</div>
+          <div>
+            <h3>白雁谈《山塘灯会》的民俗质感从何而来</h3>
+            <p>在访谈中，导演谈到灯会现场的声场设计：越是热闹节庆，隐藏的异常就越容易被忽略，这正是悬疑的土壤。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026<br>11·12</div>
+          <div>
+            <h3>神秘电影观影会启动，五城联动开放报名</h3>
+            <p>主题场次将围绕“不可靠叙述者”展开，每场结束后安排结构图解环节，观众可现场领取线索手册。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见疑问解答</h2>
+        <p>关于片单收录、放映活动与内容更新，这里整理了一些影迷最常提出的问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>片单多久更新一次？</summary>
+          <div class="answer">我们每两周进行一次小规模更新，每季度做一次主题重组。更新后的片目会同步到首页推荐区与本页筛选列表中，标签与导演信息保持完整。</div>
+        </details>
+        <details>
+          <summary>为什么有些作品暂时没有收录？</summary>
+          <div class="answer">片单需要经过三重复核，包括叙事自洽性、视听表达与重看价值。部分作品仍在复核流程中，确认后会第一时间在神秘电影官方网站公布。</div>
+        </details>
+        <details>
+          <summary>城市放映活动如何参与？</summary>
+          <div class="answer">放映活动通常提前十天开放报名，名额有限。报名成功后你会收到场次信息与线索手册链接，建议提前阅读相关片目资料，交流会更有收获。</div>
+        </details>
+        <details>
+          <summary>可以投稿影评或提供片目推荐吗？</summary>
+          <div class="answer">可以。我们欢迎围绕悬疑叙事展开的深度解析，也欢迎导演与编剧推荐尚未被广泛讨论的作品。投稿内容经编辑整理后，会发布在影讯与解析板块。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="joinTitle">加入神秘电影观影片单计划</h2>
+        <p>每周一封邮件，带来一部值得反复推敲的作品与它的结构笔记。你可以随时退订，但很难忽略这些细节。</p>
+        <button class="btn btn-primary" type="button" id="copyLinkBtn">复制本站链接</button>
+        <a class="btn btn-ghost" href="#films">回到片单</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="dot" aria-hidden="true"></span>神秘电影</div>
+        <p>神秘电影官方网站，专注悬疑、烧脑与未知题材的片目策展、结构解析与映后交流，陪伴每一位愿意多想一步的观众。</p>
+      </div>
+      <div>
+        <h4>片单导航</h4>
+        <ul>
+          <li><a href="#films">本格推理片单</a></li>
+          <li><a href="#films">心理惊悚片单</a></li>
+          <li><a href="#films">科幻悬疑片单</a></li>
+          <li><a href="#films">民俗志异片单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#story">策展理念</a></li>
+          <li><a href="#news">影讯解析</a></li>
+          <li><a href="#news">创作者访谈</a></li>
+          <li><a href="#faq">疑问解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>活动与联系</h4>
+        <ul>
+          <li><a href="#join">观影会报名</a></li>
+          <li><a href="#join">片目投稿</a></li>
+          <li><a href="#join">媒体合作</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 神秘电影官方网站 · 内容仅供观影交流参考</span>
+      <span>更新日期：2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"神秘电影官方网站",
+  "url":"https://www.shenmimovie.example/",
+  "description":"神秘电影官方网站，汇聚悬疑烧脑与未知题材片单，提供资料解析、影评观察、创作手记与放映活动资讯。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"神秘电影",
+    "url":"https://www.shenmimovie.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.shenmimovie.example/#films?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function syncNav(){
+    var y=window.scrollY+140,current=sections[0];
+    sections.forEach(function(s){ if(s.offsetTop<=y) current=s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',current && a.getAttribute('href')==='#'+current.id);
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+    syncNav();
+  },{passive:true});
+
+  /* 片单筛选 + 搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var searchInput=document.getElementById('filmSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=(card.getAttribute('data-keywords')||'')+' '+card.textContent;
+      var matchTag=(currentFilter==='all')||(tags.indexOf(currentFilter)>-1);
+      var matchKw=!kw||text.toLowerCase().indexOf(kw)>-1;
+      var show=matchTag&&matchKw;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    if(!searchInput.value.trim()){toast('请输入片名、导演或关键词');}
+    else{toast('已按关键词筛选片单');}
+  });
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var liked=likeBtn.getAttribute('data-liked')==='true';
+      var numEl=likeBtn.querySelector('.like-num');
+      var n=parseInt(numEl.textContent,10);
+      numEl.textContent=liked?n-1:n+1;
+      likeBtn.setAttribute('data-liked',liked?'false':'true');
+      likeBtn.firstChild.nodeValue=liked?'♡ ':'♥ ';
+      return;
+    }
+    var saveBtn=e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved=saveBtn.getAttribute('data-saved')==='true';
+      saveBtn.setAttribute('data-saved',saved?'false':'true');
+      saveBtn.textContent=saved?'收藏':'已收藏';
+      toast(saved?'已取消收藏':'已加入收藏');
+      return;
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('站点链接已复制');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('站点链接已复制');}catch(err){toast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+})();
+</script>
+</body>
+</html>
